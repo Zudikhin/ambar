@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Народный амбар</title>
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/nice-select.css">  
+    <link rel="stylesheet" href="css/style.css">    
+  </head>
+  <body>
+
+    <header class="header">
+      <div class="header_top">
+        <div class="container">
+          <div class="header_top_wrap">
+            <div class="header_top_wrap_left">
+              <span>Круглосуточно</span>
+              <a href="tel:8-800-775-18-78">8-800-775-18-78</a>
+            </div>
+            <div class="header_top_wrap_social">
+              <a href="#" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7.88588 12.5679L7.63775 16.1975C7.99276 16.1975 8.14651 16.0389 8.33089 15.8484L9.9953 14.1942L13.4441 16.8208C14.0767 17.1874 14.5223 16.9943 14.6929 16.2157L16.9567 5.18391L16.9573 5.18326C17.158 4.21086 16.6192 3.83061 16.0029 4.06916L2.69638 9.36729C1.78823 9.73388 1.80198 10.2604 2.542 10.4989L5.94396 11.5994L13.846 6.45725C14.2179 6.20115 14.556 6.34285 14.2779 6.59895L7.88588 12.5679Z" fill="white"></path>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M5.14636 10.537C4.73764 11.3458 5.2017 11.7324 6.26052 12.3928C7.16065 12.9526 8.40416 13.1573 9.20294 13.2392C8.87556 13.556 10.3758 12.1035 6.05516 16.2871C5.13903 17.171 6.6139 18.5892 7.52937 17.7241L10.0077 15.3179C10.9565 16.2367 11.866 17.1173 12.4861 17.7274C13.4022 18.596 14.8764 17.1898 13.9703 16.2904C13.9023 16.2253 10.6118 13.0479 10.8125 13.2425C11.6213 13.1607 12.8461 12.9439 13.7356 12.3962L13.7349 12.3955C14.7937 11.7317 15.2578 11.3458 14.8551 10.537C14.6117 10.0779 13.9556 9.69396 13.0822 10.3578C13.0822 10.3578 11.9027 11.2672 10.0004 11.2672C8.09745 11.2672 6.91861 10.3578 6.91861 10.3578C6.04582 9.6906 5.38706 10.0779 5.14636 10.537Z" fill="#fff"></path>
+                  <path d="M9.99934 10C12.2011 10 13.999 8.20919 13.999 6.00461C13.999 3.79081 12.2011 2 9.99934 2C7.79692 2 5.99902 3.79081 5.99902 6.00461C5.99902 8.20919 7.79692 10 9.99934 10ZM9.99934 4.02866C11.0812 4.02866 11.9637 4.91221 11.9637 6.00461C11.9637 7.08779 11.0812 7.97134 9.99934 7.97134C8.91744 7.97134 8.03495 7.08779 8.03495 6.00461C8.03432 4.91155 8.9168 4.02866 9.99934 4.02866Z" fill="#fff"></path>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M15.9368 10.7343C15.6458 10.3843 15.729 10.2286 15.9368 9.91571C15.9405 9.91214 18.3428 6.75071 18.5904 5.67857L18.5919 5.67786C18.7149 5.28714 18.5919 5 17.9971 5H16.029C15.528 5 15.297 5.24643 15.1732 5.52214C15.1732 5.52214 14.1712 7.80643 12.7537 9.28714C12.2961 9.715 12.0846 9.85214 11.8349 9.85214C11.7119 9.85214 11.5206 9.715 11.5206 9.32429V5.67786C11.5206 5.20929 11.3804 5 10.9656 5H7.87099C7.55673 5 7.36997 5.21857 7.36997 5.42214C7.36997 5.86643 8.07875 5.96857 8.15225 7.21857V9.93071C8.15225 10.525 8.03899 10.6343 7.78774 10.6343C7.11871 10.6343 5.49491 8.34071 4.53262 5.71571C4.33837 5.20643 4.14861 5.00071 3.64384 5.00071H1.67502C1.11325 5.00071 1 5.24714 1 5.52286C1 6.01 1.66902 8.43214 4.11111 11.6321C5.73866 13.8164 8.03074 15 10.1158 15C11.3691 15 11.5221 14.7371 11.5221 14.285C11.5221 12.1979 11.4089 12.0007 12.0366 12.0007C12.3276 12.0007 12.8287 12.1379 13.9987 13.1914C15.336 14.4407 15.5558 15 16.3043 15H18.2723C18.8334 15 19.1176 14.7371 18.9541 14.2186C18.5799 13.1279 16.0508 10.8843 15.9368 10.7343Z" fill="white"></path>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10.1722 17.9542C8.60207 17.9542 7.87228 17.7241 6.60385 16.8031C5.80138 17.8392 3.26148 18.6492 3.14997 17.2632C3.14997 16.2232 2.92098 15.3441 2.6611 14.3851C2.35146 13.2031 2 11.8871 2 9.98009C2.001 5.42605 5.72169 2 10.1304 2C14.5391 2 18 5.59506 18 10.0231C18.0149 14.3821 14.5122 17.9312 10.1722 17.9542ZM10.2379 5.937C8.09134 5.82602 6.41766 7.31802 6.04728 9.65907C5.7416 11.5971 6.28422 13.9561 6.74621 14.0791C6.96823 14.1331 7.52581 13.6801 7.87326 13.3311C8.44777 13.7301 9.11784 13.9691 9.81377 14.0261C12.038 14.1331 13.9397 12.4321 14.089 10.2001C14.1757 7.96303 12.4632 6.06902 10.2379 5.94102V5.937Z" fill="white"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header_bottom">
+        <div class="container">
+          <div class="header_bottom_block">
+            <a href="#" class="header_bottom_block_logo">
+              <img src="img/logo.svg" alt="">
+            </a>
+            <div class="header_bottom_block_right">
+              <ul>
+                <li id="menu-item-151" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-has-children menu-item-151 menu-dropdown-icon"><a href="/" aria-current="page" aria-haspopup="true" aria-expanded="false">Покупателям</a>
+                  <button class="submenu-expand" tabindex="-1">
+                    <svg width="9" height="8" viewBox="0 0 9 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.5 8L0 8.07577e-07L9 0L4.5 8Z" fill="white"/>
+                    </svg>
+                  </button>
+                  <ul class="sub-menu normal-sub">
+                    <li id="menu-item-29792" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-29792"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/category/novosti/">Новости</a></li>
+                    <li id="menu-item-50" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-50"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/magaziny/">Магазины</a></li>
+                    <li id="menu-item-152" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-152"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/o-kompanii/">О компании</a></li>
+                    <li id="menu-item-42240" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42240"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/ostavit-otzyv/">Оставить отзыв</a></li>
+                    <li id="menu-item-29751" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29751"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/podpisatsya-na-whatsapp-i-viber-rassylki/">E-mail рассылки</a></li>
+                  </ul>
+                </li>
+                <li id="menu-item-44" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-44 menu-dropdown-icon"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/postavshhikam/" aria-haspopup="true" aria-expanded="false">Поставщикам</a>
+                  <button class="submenu-expand" tabindex="-1">
+                    <svg width="9" height="8" viewBox="0 0 9 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.5 8L0 8.07577e-07L9 0L4.5 8Z" fill="white"/>
+                    </svg>
+                  </button>
+                  <ul class="sub-menu normal-sub">
+                    <li id="menu-item-19324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19324"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/kommercheskie-zakupki/">Коммерческие закупки</a></li>
+                    <li id="menu-item-19333" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19333"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/nekommercheskie-zakupki/">Некоммерческие закупки</a></li>
+                  </ul>
+                </li>
+                <li id="menu-item-18688" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18688"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/arenda/">Арендодателям</a></li>
+                <li id="menu-item-47" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-47"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/vakansii/">Соискателям</a></li>
+                <li id="menu-item-60" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-60"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/kontakty/">Контакты</a></li>
+              </ul>
+              <div class="header_bottom_block_right_btn">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+
+      <div class="main_breadcrumb">
+        <div class="container">
+          <div class="main_breadcrumb_block reverse">
+            
+            <div class="breadcrumb">
+              <div class="kama_breadcrumbs" itemscope="" itemtype="http://schema.org/BreadcrumbList">
+                <span itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+                  <a href="/" itemprop="item">
+                    <span itemprop="name">Главная</span>
+                  </a>
+                </span>
+                <span class="kb_sep">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5.25 10.5L8.75 7L5.25 3.5" stroke="#99A1AF" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ListItem">
+                  <a href="/" itemprop="item">
+                    <span itemprop="name">Покупателям</span>
+                  </a>
+                </span>
+                <span class="kb_sep">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5.25 10.5L8.75 7L5.25 3.5" stroke="#99A1AF" stroke-width="1.16667" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="kb_title">Новости</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <section class="first">
+        <img src="img/news/back_new.webp" alt="" class="desk">
+        <img src="img/news/back_new.webp" alt="" class="tablet">
+        <img src="img/news/back_new.webp" alt="" class="mob">
+        <div class="container">
+          <div class="first_block">
+            <h1>Что нового <br> <span>в Амбаре</span></h1>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="container">
+          <nav class="categories_nav">
+            <ul>
+              <li>
+                <a href="#" class="active">Все</a>
+              </li>
+              <li>
+                <a href="#">Каталог</a>
+              </li>
+              <li>
+                <a href="#">Акции</a>
+              </li>
+              <li>
+                <a href="#">Открытия</a>
+              </li>
+              <li>
+                <a href="#">КОМПАНИЯ</a>
+              </li>
+              <li>
+                <a href="#">Выгодные предложения</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="categories_search">
+            <form action="#">
+              <img src="img/search_grey.svg" alt="">
+              <input type="search" placeholder="Поиск по новостям">
+              <button type="submit" class="red_btn">НАЙТИ</button>
+            </form>
+          </div>
+          <div class="categories_list">
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/1.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">КОМПАНИЯ</span>
+                  <span class="date">24.05.2026</span>
+                </div>
+                <h4>Открытие 121-го магазина в Подмосковье</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/2.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АССОРТИМЕНТ</span>
+                  <span class="date">19.05.2026</span>
+                </div>
+                <h4>Локальные фермеры в новом сезонном меню</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/3.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">СОБСТВЕННОЕ</span>
+                  <span class="date">11.05.2026</span>
+                </div>
+                <h4>Запускаем собственное производство хлеба</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/4.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АКЦИИ</span>
+                  <span class="date">02.05.2026</span>
+                </div>
+                <h4>Снижение цен на 230 позиций корзины</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/1.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">КОМПАНИЯ</span>
+                  <span class="date">24.05.2026</span>
+                </div>
+                <h4>Открытие 121-го магазина в Подмосковье</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/2.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АССОРТИМЕНТ</span>
+                  <span class="date">19.05.2026</span>
+                </div>
+                <h4>Локальные фермеры в новом сезонном меню</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/3.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">СОБСТВЕННОЕ</span>
+                  <span class="date">11.05.2026</span>
+                </div>
+                <h4>Запускаем собственное производство хлеба</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/4.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АКЦИИ</span>
+                  <span class="date">02.05.2026</span>
+                </div>
+                <h4>Снижение цен на 230 позиций корзины</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/1.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">КОМПАНИЯ</span>
+                  <span class="date">24.05.2026</span>
+                </div>
+                <h4>Открытие 121-го магазина в Подмосковье</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/2.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АССОРТИМЕНТ</span>
+                  <span class="date">19.05.2026</span>
+                </div>
+                <h4>Локальные фермеры в новом сезонном меню</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/3.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">СОБСТВЕННОЕ</span>
+                  <span class="date">11.05.2026</span>
+                </div>
+                <h4>Запускаем собственное производство хлеба</h4>
+              </div>
+            </a>
+            <a class="card_new" href="#">
+              <div class="card_new_img">
+                <img src="img/news/4.jpg" alt="">
+              </div>
+              <div class="card_new_text">
+                <div class="card_new_info">
+                  <span class="category">АКЦИИ</span>
+                  <span class="date">02.05.2026</span>
+                </div>
+                <h4>Снижение цен на 230 позиций корзины</h4>
+              </div>
+            </a>
+          </div>
+          <nav class="navigation pagination" aria-label="Записи">
+            <div class="nav-links">
+              <a class="prev page-numbers" href="#">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12.6666 8L3.33329 8" stroke="#1A1A1A" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8 12.6667L3.33333 8.00002L8 3.33335" stroke="#1A1A1A" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="page-numbers" href="#">1</a>
+              <span aria-current="page" class="page-numbers current">2</span>
+              <a class="page-numbers" href="#">3</a>
+              <a class="page-numbers" href="#">4</a>
+              <span class="page-numbers dots">…</span>
+              <a class="page-numbers" href="#">46</a>
+              <a class="next page-numbers" href="#">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M3.33337 8H12.6667" stroke="#1A1A1A" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M8 3.33331L12.6667 7.99998L8 12.6666" stroke="#1A1A1A" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </nav>
+        </div>
+      </section>
+
+    </main>    
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer_block">
+          <div class="footer_block_left">
+            <img src="img/logo.svg" alt="">
+            <p>Сеть продуктовых дискаунтеров. Работаем с 2021 года.</p>
+          </div>
+          <div class="footer_block_right">
+            <div class="footer_block_right_col">
+              <h4><a href="#">ПОКУПАТЕЛЯМ</a></h4>
+              <ul>
+                <li>
+                  <a href="#">Выбор покупателей</a>
+                </li>
+                <li>
+                  <a href="#">Новости</a>
+                </li>
+                <li>
+                  <a href="#">Магазины</a>
+                </li>
+                <li>
+                  <a href="#">О компании</a>
+                </li>
+                <li>
+                  <a href="#">Оставить отзыв</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer_block_right_col">
+              <h4><a href="#">Поставщикам</a></h4>
+              <ul>
+                <li>
+                  <a href="#">Поставщикам</a>
+                </li>
+                <li>
+                  <a href="#">Коммерческие закупки</a>
+                </li>
+                <li>
+                  <a href="#">Некоммерческие закупки</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer_block_right_col">
+              <h4><a href="#">Инфо</a></h4>
+              <ul>
+                <li>
+                  <a href="#">Арендодателям</a>
+                </li>
+                <li>
+                  <a href="#">Вакансии</a>
+                </li>
+                <li>
+                  <a href="#">Контакты</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer_block_right_col">
+              <h4><a href="#">КОНТАКТЫ</a></h4>
+              <a href="tel:88007751878" class="tel">8-800-775-18-78</a>
+              <div class="social">
+                <a href="#" target="_blank">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7.88588 12.5679L7.63775 16.1975C7.99276 16.1975 8.14651 16.0389 8.33089 15.8484L9.9953 14.1942L13.4441 16.8208C14.0767 17.1874 14.5223 16.9943 14.6929 16.2157L16.9567 5.18391L16.9573 5.18326C17.158 4.21086 16.6192 3.83061 16.0029 4.06916L2.69638 9.36729C1.78823 9.73388 1.80198 10.2604 2.542 10.4989L5.94396 11.5994L13.846 6.45725C14.2179 6.20115 14.556 6.34285 14.2779 6.59895L7.88588 12.5679Z" fill="white"/>
+                  </svg>
+                </a>
+                <a href="#" target="_blank">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5.14636 10.537C4.73764 11.3458 5.2017 11.7324 6.26052 12.3928C7.16065 12.9526 8.40416 13.1573 9.20294 13.2392C8.87556 13.556 10.3758 12.1035 6.05516 16.2871C5.13903 17.171 6.6139 18.5892 7.52937 17.7241L10.0077 15.3179C10.9565 16.2367 11.866 17.1173 12.4861 17.7274C13.4022 18.596 14.8764 17.1898 13.9703 16.2904C13.9023 16.2253 10.6118 13.0479 10.8125 13.2425C11.6213 13.1607 12.8461 12.9439 13.7356 12.3962L13.7349 12.3955C14.7937 11.7317 15.2578 11.3458 14.8551 10.537C14.6117 10.0779 13.9556 9.69396 13.0822 10.3578C13.0822 10.3578 11.9027 11.2672 10.0004 11.2672C8.09745 11.2672 6.91861 10.3578 6.91861 10.3578C6.04582 9.6906 5.38706 10.0779 5.14636 10.537Z" fill="#fff"/>
+                    <path d="M9.99934 10C12.2011 10 13.999 8.20919 13.999 6.00461C13.999 3.79081 12.2011 2 9.99934 2C7.79692 2 5.99902 3.79081 5.99902 6.00461C5.99902 8.20919 7.79692 10 9.99934 10ZM9.99934 4.02866C11.0812 4.02866 11.9637 4.91221 11.9637 6.00461C11.9637 7.08779 11.0812 7.97134 9.99934 7.97134C8.91744 7.97134 8.03495 7.08779 8.03495 6.00461C8.03432 4.91155 8.9168 4.02866 9.99934 4.02866Z" fill="#fff"/>
+                  </svg>
+                </a>
+                <a href="#" target="_blank">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15.9368 10.7343C15.6458 10.3843 15.729 10.2286 15.9368 9.91571C15.9405 9.91214 18.3428 6.75071 18.5904 5.67857L18.5919 5.67786C18.7149 5.28714 18.5919 5 17.9971 5H16.029C15.528 5 15.297 5.24643 15.1732 5.52214C15.1732 5.52214 14.1712 7.80643 12.7537 9.28714C12.2961 9.715 12.0846 9.85214 11.8349 9.85214C11.7119 9.85214 11.5206 9.715 11.5206 9.32429V5.67786C11.5206 5.20929 11.3804 5 10.9656 5H7.87099C7.55673 5 7.36997 5.21857 7.36997 5.42214C7.36997 5.86643 8.07875 5.96857 8.15225 7.21857V9.93071C8.15225 10.525 8.03899 10.6343 7.78774 10.6343C7.11871 10.6343 5.49491 8.34071 4.53262 5.71571C4.33837 5.20643 4.14861 5.00071 3.64384 5.00071H1.67502C1.11325 5.00071 1 5.24714 1 5.52286C1 6.01 1.66902 8.43214 4.11111 11.6321C5.73866 13.8164 8.03074 15 10.1158 15C11.3691 15 11.5221 14.7371 11.5221 14.285C11.5221 12.1979 11.4089 12.0007 12.0366 12.0007C12.3276 12.0007 12.8287 12.1379 13.9987 13.1914C15.336 14.4407 15.5558 15 16.3043 15H18.2723C18.8334 15 19.1176 14.7371 18.9541 14.2186C18.5799 13.1279 16.0508 10.8843 15.9368 10.7343Z" fill="white"/>
+                  </svg>
+                </a>
+                <a href="#" target="_blank">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10.1722 17.9542C8.60207 17.9542 7.87228 17.7241 6.60385 16.8031C5.80138 17.8392 3.26148 18.6492 3.14997 17.2632C3.14997 16.2232 2.92098 15.3441 2.6611 14.3851C2.35146 13.2031 2 11.8871 2 9.98009C2.001 5.42605 5.72169 2 10.1304 2C14.5391 2 18 5.59506 18 10.0231C18.0149 14.3821 14.5122 17.9312 10.1722 17.9542ZM10.2379 5.937C8.09134 5.82602 6.41766 7.31802 6.04728 9.65907C5.7416 11.5971 6.28422 13.9561 6.74621 14.0791C6.96823 14.1331 7.52581 13.6801 7.87326 13.3311C8.44777 13.7301 9.11784 13.9691 9.81377 14.0261C12.038 14.1331 13.9397 12.4321 14.089 10.2001C14.1757 7.96303 12.4632 6.06902 10.2379 5.94102V5.937Z" fill="white"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer_down">
+          <p>© 2021 — 2026 НАРОДНЫЙ АМБАР · ВСЕ ПРАВА ЗАЩИЩЕНЫ</p>
+          <a href="#">Политика обработки персональных данных</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="dropdown">
+      <ul>
+        <li id="menu-item-151" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-has-children menu-item-151 menu-dropdown-icon"><a href="/" aria-current="page" aria-haspopup="true" aria-expanded="false">Покупателям</a>
+          <button class="submenu-expand" tabindex="-1">
+            <svg width="9" height="8" viewBox="0 0 9 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.5 8L0 8.07577e-07L9 0L4.5 8Z" fill="white"/>
+            </svg>
+          </button>
+          <ul class="sub-menu normal-sub">
+            <li id="menu-item-29792" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-29792"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/category/novosti/">Новости</a></li>
+            <li id="menu-item-50" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-50"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/magaziny/">Магазины</a></li>
+            <li id="menu-item-152" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-152"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/o-kompanii/">О компании</a></li>
+            <li id="menu-item-42240" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42240"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/ostavit-otzyv/">Оставить отзыв</a></li>
+            <li id="menu-item-29751" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29751"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/podpisatsya-na-whatsapp-i-viber-rassylki/">E-mail рассылки</a></li>
+          </ul>
+        </li>
+        <li id="menu-item-44" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-44 menu-dropdown-icon"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/postavshhikam/" aria-haspopup="true" aria-expanded="false">Поставщикам</a>
+          <button class="submenu-expand" tabindex="-1">
+            <svg width="9" height="8" viewBox="0 0 9 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.5 8L0 8.07577e-07L9 0L4.5 8Z" fill="white"/>
+            </svg>
+          </button>
+          <ul class="sub-menu normal-sub">
+            <li id="menu-item-19324" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19324"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/kommercheskie-zakupki/">Коммерческие закупки</a></li>
+            <li id="menu-item-19333" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19333"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/nekommercheskie-zakupki/">Некоммерческие закупки</a></li>
+          </ul>
+        </li>
+        <li id="menu-item-18688" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18688"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/arenda/">Арендодателям</a></li>
+        <li id="menu-item-47" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-47"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/vakansii/">Соискателям</a></li>
+        <li id="menu-item-60" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-60"><a href="https://xn--80aaadn4awdcivi1l.xn--p1ai/kontakty/">Контакты</a></li>
+      </ul>
+      <div class="dropdown_down">
+        <div class="dropdown_down_tel">
+          <span>Круглосуточно</span>
+          <a href="tel:88007751878">8-800-775-18-78</a>
+        </div>
+        <div class="dropdown_down_social">
+          <span>Мы в социальных сетях</span>
+          <div class="dropdown_down_social_list">
+            <a href="#" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.88588 12.5679L7.63775 16.1975C7.99276 16.1975 8.14651 16.0389 8.33089 15.8484L9.9953 14.1942L13.4441 16.8208C14.0767 17.1874 14.5223 16.9943 14.6929 16.2157L16.9567 5.18391L16.9573 5.18326C17.158 4.21086 16.6192 3.83061 16.0029 4.06916L2.69638 9.36729C1.78823 9.73388 1.80198 10.2604 2.542 10.4989L5.94396 11.5994L13.846 6.45725C14.2179 6.20115 14.556 6.34285 14.2779 6.59895L7.88588 12.5679Z" fill="white"></path>
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5.14636 10.537C4.73764 11.3458 5.2017 11.7324 6.26052 12.3928C7.16065 12.9526 8.40416 13.1573 9.20294 13.2392C8.87556 13.556 10.3758 12.1035 6.05516 16.2871C5.13903 17.171 6.6139 18.5892 7.52937 17.7241L10.0077 15.3179C10.9565 16.2367 11.866 17.1173 12.4861 17.7274C13.4022 18.596 14.8764 17.1898 13.9703 16.2904C13.9023 16.2253 10.6118 13.0479 10.8125 13.2425C11.6213 13.1607 12.8461 12.9439 13.7356 12.3962L13.7349 12.3955C14.7937 11.7317 15.2578 11.3458 14.8551 10.537C14.6117 10.0779 13.9556 9.69396 13.0822 10.3578C13.0822 10.3578 11.9027 11.2672 10.0004 11.2672C8.09745 11.2672 6.91861 10.3578 6.91861 10.3578C6.04582 9.6906 5.38706 10.0779 5.14636 10.537Z" fill="#fff"></path>
+                <path d="M9.99934 10C12.2011 10 13.999 8.20919 13.999 6.00461C13.999 3.79081 12.2011 2 9.99934 2C7.79692 2 5.99902 3.79081 5.99902 6.00461C5.99902 8.20919 7.79692 10 9.99934 10ZM9.99934 4.02866C11.0812 4.02866 11.9637 4.91221 11.9637 6.00461C11.9637 7.08779 11.0812 7.97134 9.99934 7.97134C8.91744 7.97134 8.03495 7.08779 8.03495 6.00461C8.03432 4.91155 8.9168 4.02866 9.99934 4.02866Z" fill="#fff"></path>
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.9368 10.7343C15.6458 10.3843 15.729 10.2286 15.9368 9.91571C15.9405 9.91214 18.3428 6.75071 18.5904 5.67857L18.5919 5.67786C18.7149 5.28714 18.5919 5 17.9971 5H16.029C15.528 5 15.297 5.24643 15.1732 5.52214C15.1732 5.52214 14.1712 7.80643 12.7537 9.28714C12.2961 9.715 12.0846 9.85214 11.8349 9.85214C11.7119 9.85214 11.5206 9.715 11.5206 9.32429V5.67786C11.5206 5.20929 11.3804 5 10.9656 5H7.87099C7.55673 5 7.36997 5.21857 7.36997 5.42214C7.36997 5.86643 8.07875 5.96857 8.15225 7.21857V9.93071C8.15225 10.525 8.03899 10.6343 7.78774 10.6343C7.11871 10.6343 5.49491 8.34071 4.53262 5.71571C4.33837 5.20643 4.14861 5.00071 3.64384 5.00071H1.67502C1.11325 5.00071 1 5.24714 1 5.52286C1 6.01 1.66902 8.43214 4.11111 11.6321C5.73866 13.8164 8.03074 15 10.1158 15C11.3691 15 11.5221 14.7371 11.5221 14.285C11.5221 12.1979 11.4089 12.0007 12.0366 12.0007C12.3276 12.0007 12.8287 12.1379 13.9987 13.1914C15.336 14.4407 15.5558 15 16.3043 15H18.2723C18.8334 15 19.1176 14.7371 18.9541 14.2186C18.5799 13.1279 16.0508 10.8843 15.9368 10.7343Z" fill="white"></path>
+              </svg>
+            </a>
+            <a href="#" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.1722 17.9542C8.60207 17.9542 7.87228 17.7241 6.60385 16.8031C5.80138 17.8392 3.26148 18.6492 3.14997 17.2632C3.14997 16.2232 2.92098 15.3441 2.6611 14.3851C2.35146 13.2031 2 11.8871 2 9.98009C2.001 5.42605 5.72169 2 10.1304 2C14.5391 2 18 5.59506 18 10.0231C18.0149 14.3821 14.5122 17.9312 10.1722 17.9542ZM10.2379 5.937C8.09134 5.82602 6.41766 7.31802 6.04728 9.65907C5.7416 11.5971 6.28422 13.9561 6.74621 14.0791C6.96823 14.1331 7.52581 13.6801 7.87326 13.3311C8.44777 13.7301 9.11784 13.9691 9.81377 14.0261C12.038 14.1331 13.9397 12.4321 14.089 10.2001C14.1757 7.96303 12.4632 6.06902 10.2379 5.94102V5.937Z" fill="white"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/slick.js"></script>
+    <script src="js/jquery.nice-select.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.9/jquery.inputmask.min.js"></script>
+    <script src="js/main.js"></script>
+
+  </body>
+</html>
